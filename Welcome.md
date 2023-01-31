@@ -27,4 +27,4 @@ For more information about what it is, please refer to [README](https://github.c
 
 ## Performance and optimization
 
-## Other informations
+## Other information
