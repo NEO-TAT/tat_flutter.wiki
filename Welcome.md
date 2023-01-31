@@ -11,7 +11,7 @@ For more information about what it is, please refer to [README](https://github.c
 
 ## Getting help
 
-## How the documentation is organized
+## How the wiki is organized
 
 ## Code structure overview
 
